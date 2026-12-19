@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/kaanuunl/hi-/actions/workflows/ci.yml"><img src="https://github.com/kaanuunl/hi-/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/kaanuunl/NetPulse/releases/latest"><img src="https://img.shields.io/github/v/release/kaanuunl/NetPulse?label=download&color=2a78d6" alt="Download the latest release"></a>
   <img src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-2a78d6" alt="Windows 10 | 11">
   <img src="https://img.shields.io/badge/python-3.9%2B-3776ab" alt="Python 3.9+">
   <img src="https://img.shields.io/badge/license-MIT-0ca30c" alt="MIT">
@@ -70,7 +70,7 @@
 
 ### Prebuilt program (recommended)
 
-1. Download `NetPulse.exe` from the [Releases](https://github.com/kaanuunl/hi-/releases) page.
+1. Download `NetPulse.exe` from the [Releases](https://github.com/kaanuunl/NetPulse/releases/latest) page.
 2. Double-click it. The dashboard opens in your browser and the icon appears in the system tray.
 3. For per-app speed and internet blocking, click **Run as administrator** in the dashboard.
 
@@ -81,8 +81,8 @@
 Requires [Python 3.9 or newer](https://www.python.org/downloads/).
 
 ```bat
-git clone https://github.com/kaanuunl/hi-.git
-cd hi-
+git clone https://github.com/kaanuunl/NetPulse.git
+cd NetPulse
 run.bat
 ```
 
